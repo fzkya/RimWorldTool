@@ -1,7 +1,7 @@
-# RimWorld Mod 管理器（排序 & 红字修复）
+﻿# RimWorld Mod 管理器（排序 & 红字修复）
 
-> **最新版本：1.1.7.10（2026-12-12）**  
-> 更新内容：[RimWorldTool1.1.7.10_更新日志.md](RimWorldTool1.1.7.10_更新日志.md)
+> **最新版本：1.1.7.11（2026-12-13）**  
+> 更新内容：[RimWorldTool1.1.7.11_更新日志.md](RimWorldTool1.1.7.11_更新日志.md)
 
 ## 本地 AI
 
